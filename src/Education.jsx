@@ -12,12 +12,12 @@ const Education = () => {
       <div className="card2">
         <h3>Higher Secondary (X)</h3>
         <p>Swami Matric Higher And  Secondary School | 2019 – 2020</p>
-        <p>Percentage: 87%</p>
+        <p>Percentage: 89%</p>
       </div>
       <div className="card3">
         <h3>Higher Secondary (XII)</h3>
         <p>Swami Matric Higher And  Secondary School | 2020 – 2022</p>
-        <p>Percentage: 89%</p>
+        <p>Percentage: 87%</p>
       </div>
     </section>
   );
