@@ -1,0 +1,397 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  color: #e6edf3;
+  background: linear-gradient(-45deg, #0d1117, #161b22, #1f2937, #111827);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0d1117;
+  /* Dark theme */
+  color: #e6edf3;
+  line-height: 1.6;
+}
+
+.username {
+  color: #ffcc70;
+}
+
+/* Navbar */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(13, 17, 23, 0.95);
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+  z-index: 1000;
+  border-bottom: 1px solid #161b22;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav ul li a {
+  color: #58a6ff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffcc70;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.personal1:hover {
+  color: #fff200;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.personal2:hover {
+  color: #fff200;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* Sections */
+section {
+  min-height: 100vh;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Hero (Intro) */
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.hero a {
+  margin-top: 20px;
+  display: inline-block;
+  padding: 12px 25px;
+  background: #024c10;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero a:hover {
+  background: #48a259;
+}
+
+.herocon:hover {
+  font-weight: bold;
+  /* color: #fff200; */
+  font-style: italic;
+  font-size: 20px;
+}
+
+/* Section Titles */
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.prfname {
+  color: #ffcc70;
+  ;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #58a6ff;
+  margin: 10px auto;
+  border-radius: 5px;
+}
+
+.personal:hover {
+  font-weight: bold;
+  /* color: #fff200; */
+  font-style: italic;
+  font-size: 20px;
+}
+
+/* Profile, Education, Skills Layout */
+.content-box {
+  max-width: 800px;
+  background: #161b22;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  text-align: left;
+}
+
+.card1:hover {
+  font-weight: bold;
+  color: #fff200;
+  font-style: italic;
+  font-size: 20px;
+}
+
+.card2:hover {
+  font-weight: bold;
+  color: #fff200;
+  font-style: italic;
+  font-size: 20px;
+}
+
+.card3:hover {
+  font-weight: bold;
+  color: #fff200;
+  font-style: italic;
+  font-size: 20px;
+}
+
+.content-box p {
+  margin-bottom: 10px;
+}
+
+.cer1:hover {
+  font-weight: bold;
+  color: #fff200;
+  font-style: italic;
+  font-size: 20px;
+}
+
+.cer2:hover {
+  font-weight: bold;
+  color: #fff200;
+  font-style: italic;
+  font-size: 20px;
+}
+
+.cer3:hover {
+  font-weight: bold;
+  color: #fff200;
+  font-style: italic;
+  font-size: 20px;
+}
+
+.content-box strong {
+  color: #58a6ff;
+}
+
+#skills {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+#skills h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: inline-block;
+  text-align: left;
+}
+
+.skills-list li {
+  font-size: 1.2rem;
+  margin: 12px 0;
+  padding: 10px 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid #00f0ff;
+  border-radius: 6px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.skills-list li:hover {
+  transform: translateX(10px);
+  background: rgba(0, 240, 255, 0.1);
+}
+
+/* Section styling */
+.section-title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffcc70;
+}
+
+/* Work Experience */
+.experience-section {
+  padding: 50px;
+  /* background: #1c1c1c; */
+  color: #fff;
+}
+
+.experience-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  margin: 15px auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  max-width: 800px;
+}
+
+.experience-card:hover {
+  transform: translateX(10px);
+  background: rgba(0, 240, 255, 0.1);
+  cursor: pointer;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+}
+
+.job-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ffcc70;
+}
+
+.job-duration {
+  font-style: italic;
+  margin: 5px 0;
+  color: #aaa;
+}
+
+.job-desc {
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+/* Projects */
+.projects-section {
+  padding: 50px;
+  /* background: #111; */
+  color: #fff;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  margin: 15px auto;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  max-width: 800px;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+  transform: translateX(10px);
+  background: rgba(0, 240, 255, 0.1);
+  cursor: pointer;
+  transform: translateY(-5px);
+}
+
+
+.project-title {
+  font-size: 1.3rem;
+  color: #ffcc70;
+}
+
+.project-desc {
+  margin: 10px 0;
+}
+
+.tech-used {
+  font-weight: bold;
+  color: #aaa;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.section {
+  min-height: 100vh;
+  /* each section full screen height */
+  padding: 60px;
+}
+
+.durati {
+  font-weight: bold;
+  font-style: italic;
+  color: ivory;
+}
+
+.footer {
+  justify-content: center;
+  align-items: center;
+  margin-left: 45%;
+  font-weight: bold;
+  color: #ffcc70;
+  font-size: large;
+
+}
+
+.footer:hover {
+  font-style: italic;
+  color: #e6edf3;
+  cursor: pointer;
+}
+
+.footer1 {
+  justify-content: center;
+  align-items: center;
+  margin-left: 48%;
+  font-weight: bold;
+  color: #ffcc70;
+  font-size: large;
+}
+
+.footer1:hover {
+  font-style: italic;
+  color: #e6edf3;
+  cursor: pointer;
+}
