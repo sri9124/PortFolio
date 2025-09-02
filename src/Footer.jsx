@@ -5,7 +5,7 @@ function Footer() {
     <div >
       <p className='footer'>&copy; Created By: Sridhar K</p>
       {/* <p>Sridhar K</p> */}
-      <p className='footer1'>THANK YOU </p>
+      <p className='footer1'>THANK YOU... </p>
     </div>
   )
 }
